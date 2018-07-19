@@ -8,6 +8,6 @@ Como al estar en nube el sistema operativo en este caso RedHat no se puede boote
 
 ## **1. Ingresar AWS Consola Web.**
 
-
+![](https://github.com/YairPR/AWS/blob/master/0001.jpg)
 
 2. 
