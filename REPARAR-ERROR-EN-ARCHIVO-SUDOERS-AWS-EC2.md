@@ -1,0 +1,13 @@
+# Reparar Error en archivo **sudoers** en AWS EC2 - Fix error in file **sudoers** EC2
+
+Al modificar el archivo sudoers y luego querer ingresar como root con **sudo su -** sale un mensaje de error:
+
+-"parse error in /etc/sudoers"
+
+Como al estar en nube el sistema operativo en este caso RedHat no se puede bootear para poder modificar el archivo y volver a carga el SO entonces se tiene que:
+
+## **1. Ingresar AWS Consola Web.**
+
+
+
+2. 
