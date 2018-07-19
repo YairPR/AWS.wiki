@@ -30,7 +30,11 @@ En mi caso la instancia para este ejemplo será: **secundaria** la cual vamos a 
 # **3. Volumenés EBS**
 
 Antes de comenzar cualquier actividad se tiene que realizar un backup del volumen que presenta el problema para este caso validamos en la sección **instances **el **id de la instancia **y vamos a la sección **volumes **para validar que volumen esta adjunto a esa instancia.
+
+![](https://github.com/YairPR/AWS/blob/master/0005.jpg)
+
 Luego procedemos a sacar backup en la sección de **snapshots >> create snapshot >> volume id (el que se validó anteriormente) >> una breve descripcion y presiona create snapshot **. Esto tomará un tiempo de acuerdo al tamaño del volumen.
+
 
 
 
