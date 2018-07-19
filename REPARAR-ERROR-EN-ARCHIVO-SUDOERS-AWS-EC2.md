@@ -10,4 +10,7 @@ Como al estar en nube el sistema operativo en este caso RedHat no se puede boote
 
 ![](https://github.com/YairPR/AWS/blob/master/0001.jpg)
 
-2. 
+## **2. Ingresar en AWS a **EC2** en la parte izquierda **INSTANCES****
+
+Se tiene que crear una nueva instancia EC2 teniendo en cuenta que debe tener la mis zona horaria o AvailibiltyZone que la instancia a recuperar.
+
