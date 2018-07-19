@@ -37,6 +37,23 @@ Luego procedemos a sacar backup en la sección de **snapshots >> create snapshot
 
 ![](https://github.com/YairPR/AWS/blob/master/0006.jpg)
 
-Con el backup creado procedemos a realizar el **detach** en la sección **Volumes** seleccionamos el volumen de la instancia que vamos a recuperar.
+Con el backup creado procedemos a realizar el **detach** en la sección **Volumes** seleccionamos el volumen de la instancia que vamos a recuperar (primaria en el ejemplo).
+**Click derecho >> Detach Volume >> YES DETACH**
+
+![](https://github.com/YairPR/AWS/blob/master/0007.jpg)
+
+En la grilla podemos ver el estado del volumen que se encuentra in-use despues de detach debe pasar a available.
+Una vez disponible el volumen de la instancia **"primaria"** procedemos a realizar el attach a la instancia **"secundaria"** de la siguiente forma: 
+**Nota: Para este ejemplo usare otro volumen es solo referencial las imágenes.**
+
+![](https://github.com/YairPR/AWS/blob/master/0008.jpg)
+
+En este punto se debe **seleccionar** el id de la instancia **secundaria** . Si no sale la instancia secundaria que se ha creado para realizar la recuperación es muy probable que no este asignada la misma **ZoneAvailibilty** que se mencionó antes, en todo caso seleccionar la instancia y el campo **Device** para este caso dejarlo como esta **/dev/sdf** y **click en Attach.**
+
+![](https://github.com/YairPR/AWS/blob/master/0009.jpg)
+
+Se puede validar en la seccion volumes que el volumen adjuntado cambia de available a in-use; luego en la sección instances levantar la instancia ec2 (secundaria para este ejemplo).** Click derecho >> Instance State >> start >> YES START**
+
+
 
 
