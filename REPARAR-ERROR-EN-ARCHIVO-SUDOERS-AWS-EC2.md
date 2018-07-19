@@ -14,3 +14,11 @@ Como al estar en nube el sistema operativo en este caso RedHat no se puede boote
 
 Se tiene que crear una nueva instancia EC2 teniendo en cuenta que debe tener la mis zona horaria o AvailibiltyZone que la instancia a recuperar.
 
+![](https://github.com/YairPR/AWS/blob/master/0002.jpg)
+
+Crear una nueva instancia validando la zonadisponible y la seccion de 
+
+LauchInstance/Select (Seleccionar la misma plataforma de la instancia que va a recuperar) >> Configure Instance >> SubNet
+
+
+
