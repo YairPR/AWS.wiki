@@ -23,18 +23,20 @@ En la parte izquierda selecciona INSTANCES ahora se tiene que crear una nueva in
 Crear la nueva instancia validando la zonadisponible y la seccion: 
 **LauchInstance/Select (Seleccionar la misma plataforma de la instancia que va a recuperar) >> Configure Instance >> SubNet**
 
-En mi caso la instancia para este ejemplo será: **secundaria** la cual vamos a mantener en **stopped **para esto hacemos **clik derech**o sobre la instancia y seleccionamos **instance state >> stop**
+En mi caso la instancia para este ejemplo será: **secundaria** la cual vamos a mantener en **stopped** para esto hacemos **clik derech**o sobre la instancia y seleccionamos **instance state >> stop**
 
 ![](https://github.com/YairPR/AWS/blob/master/0003.jpg)
 
 # **3. Volumenés EBS**
 
-Antes de comenzar cualquier actividad se tiene que realizar un backup del volumen que presenta el problema para este caso validamos en la sección **instances **el **id de la instancia **y vamos a la sección **volumes **para validar que volumen esta adjunto a esa instancia.
+Antes de comenzar cualquier actividad se tiene que realizar un backup del volumen que presenta el problema para este caso validamos en la sección **instances** el **id de la instancia** y vamos a la sección **volumes** para validar que volumen esta adjunto a esa instancia. 
 
 ![](https://github.com/YairPR/AWS/blob/master/0005.jpg)
 
-Luego procedemos a sacar backup en la sección de **snapshots >> create snapshot >> volume id (el que se validó anteriormente) >> una breve descripcion y presiona create snapshot **. Esto tomará un tiempo de acuerdo al tamaño del volumen.
+Luego procedemos a sacar backup en la sección de **snapshots >> create snapshot >> volume id (el que se validó anteriormente) >> una breve descripcion y presiona create snapshot** . Esto tomará un tiempo de acuerdo al tamaño del volumen.
 
+![](https://github.com/YairPR/AWS/blob/master/0006.jpg)
 
+Con el backup creado procedemos a realizar el **detach** en la sección **Volumes** seleccionamos el volumen de la instancia que vamos a recuperar.
 
 
