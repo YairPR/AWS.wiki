@@ -52,8 +52,25 @@ En este punto se debe **seleccionar** el id de la instancia **secundaria** . Si 
 
 ![](https://github.com/YairPR/AWS/blob/master/0009.jpg)
 
-Se puede validar en la seccion volumes que el volumen adjuntado cambia de available a in-use; luego en la sección instances levantar la instancia ec2 (secundaria para este ejemplo).** Click derecho >> Instance State >> start >> YES START**
+Se puede validar en la seccion volumes que el volumen adjuntado cambia de available a in-use; luego en la sección instances levantar la instancia ec2 (secundaria para este ejemplo). ** Click derecho >> Instance State >> start >> YES START**
 
+**## 4. Reparar archivo dañado**
 
+Conectar a ec2 "secundaria" median ssh con llave *.pem otrogada al momento de crear dicha instancia.
+Realiar los siguiente una vez en la consola:
+- **sudo su -**
+- Ejecutar: **sudo lsblk** para validar los volúmenes adjuntados.
+- Crear directorio para montar la unidad en mi caso xvdf2 que es la que contiene todo el filesystem 
+**sudo mkdir -m 000 /vol-a**
+- Montar unidad:
+**sudo mount /dev/xvdf2 /vol-a**
+- Verificar
+**df Ph**
 
+![](https://github.com/YairPR/AWS/blob/master/0010.jpg)
 
+Luego de tener ya la unidad montada se puede ingresar con **cd /vol-a** y modificar el archivo sudoers.
+**cd etc - ls -la sudoers -  vi sudoers**
+
+Una vez terminado la modificación de desmonta la unidad: **sudo umount /dev/xvdf2 /vol-a** .
+Para terminar se hace Detach del volumen reparado y se asigna nuevamente a la instancia primaria teniendo en cuenta que se debe asignar como unidad o dispositivo root **/dev/sda1** en mi caso;  se inicia la instancia y se valida la corrección del problema.
